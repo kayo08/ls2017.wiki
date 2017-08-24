@@ -15,4 +15,4 @@ ii) O utilitário para mostrar a documetação de determinado comando é "man [n
 
 iii) Rsync é o comando utilizado para copiar e sincronizar arquivos e diretórios remotamente. Com a ajuda do comando rsync, você pode copiar e sincronizar seus arquivos remotamente e localmente através de diretórios, em discos de  rede, realizar backups de dados e espelhamento entre dois computadores com Linux.
 
-iv) tail -f [arquivo]
+iv) tail -f [arquivo].txt
