@@ -27,35 +27,57 @@
 **(d)(e)(f)**
 # App Definition & Developmente
 ## Database & Data Warehouse
+MySQL
 ## Streaming
+Amazon Kinesis
 ## SCM
+GitHub
 ## Registry Services
+Amazon ECR
 ## Aplicatoin Definition
+Bitnami
 
 # Orchestration & Management
 ## Scheduling & Orchestration
+Amazon ECS
 ## Coordination & Service Discovery
+Hyperbahn
 ## Service Management
+Kong
 
 # Runtime
 ## Cloud-Native Storage
+DellEMC
 ## Container Runtime
+Cri-o
 ## Clound-Native Network
+Aporeto
 
 # Provisioning
 ## Bare Metal
+Openstack
 ## Infr. Automation
-## Host Management / ooling
+Helm
+## Host Management / Tooling
+Puppet
 ## CI/CD
+GitLab Runner
 ## CI/CD Security
+TwistLock
 
 # Public Cloud
+Microsoft Azure
 
 # Plataforms
 ## Paas / Container Service
+Ubuntu
 ## Serverless / Event-based
+Azure Functions
 
 # Observability & Analysis
 ## Monitoring
+Centreon
 ## Logging
+Fluentd
 ## Tracing
+Jaeger
