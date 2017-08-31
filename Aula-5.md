@@ -23,3 +23,18 @@
 9)Provisioning > CI/CD Security > **Twistlock**: fornece uma abrangente segurança para contêineres para equipes usando Docker, Kubernetes e outras ferramentas nativas da nuvem. Desde a segurança dos contêineres em tempo de execução, até o cumprimento da conformidade no pipeline CI / CD, o Twistlock é uma plataforma centralizada para proteger aplicativos contra as ameaças.
 
 10)Orchestration & Management > Scheduling & Orchetration > **Amazon ECS**: é um serviço de gerenciamento de contêineres altamente escalável e de alto desempenho compatível com contêineres do Docker que permite executar facilmente aplicações em um cluster gerenciado de instâncias do Amazon EC2. Você pode usar o Amazon ECS para programar a colocação de contêineres no cluster com base em suas necessidades de recursos e requisitos de disponibilidade.
+
+**(d)(e)(f)**
+# App Definition & Developmente
+
+# Orchestration & Management
+
+# Runtime
+
+# Provisioning
+
+# Public Clound
+
+# Plataforms
+
+# Observability & Analysis
