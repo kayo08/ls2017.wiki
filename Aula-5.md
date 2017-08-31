@@ -26,15 +26,36 @@
 
 **(d)(e)(f)**
 # App Definition & Developmente
+## Database & Data Warehouse
+## Streaming
+## SCM
+## Registry Services
+## Aplicatoin Definition
 
 # Orchestration & Management
+## Scheduling & Orchestration
+## Coordination & Service Discovery
+## Service Management
 
 # Runtime
+## Cloud-Native Storage
+## Container Runtime
+## Clound-Native Network
 
 # Provisioning
+## Bare Metal
+## Infr. Automation
+## Host Management / ooling
+## CI/CD
+## CI/CD Security
 
-# Public Clound
+# Public Cloud
 
 # Plataforms
+## Paas / Container Service
+## Serverless / Event-based
 
 # Observability & Analysis
+## Monitoring
+## Logging
+## Tracing
