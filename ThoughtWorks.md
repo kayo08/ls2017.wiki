@@ -1,0 +1,1 @@
+As tecnologias apresentada que não foram entendidas, foram estudadas para compreende-las e descobrir qual a sua finalidade. Com isso as tecnologia apresentada foram compreendidas.
